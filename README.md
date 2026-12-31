@@ -40,12 +40,12 @@ There is a ready-to-use Docker image hosted on Github.
 
 * Download the image:
   ```shell
-  $ docker pull ghcr.io/wneessen/js-mailer:main
+  $ docker pull ghcr.io/wneessen/js-mailer:latest
   ```
 * Get your config files in place
 * Run the image:
   ```shell
-  $ docker run -p 8765:8765 -v /etc/js-mailer:/etc/js-mailer ghcr.io/wneessen/js-mailer:main
+  $ docker run -p 8765:8765 -v /etc/js-mailer:/etc/js-mailer ghcr.io/wneessen/js-mailer:latest
   ```
 
 ## Configuration
